@@ -1,9 +1,0 @@
-{
-  "redirects": [
-    {
-      "source": "/(.*)",
-      "destination": "https://dev-nested-wheel.pantheonsite.io/$1",
-      "permanent": true
-    }
-  ]
-}
